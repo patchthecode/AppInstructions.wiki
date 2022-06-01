@@ -12,7 +12,8 @@ Bugs are submitted on this [discord channel](https://discord.com/channels/917262
 Example of a submitted issue:
 ```
 Title: The login button is unresponsive
-Description: Double click on the feed tab (instead of single clicking on it), and then click on the Me tab. Now the login button no longer works.
+Description: Double click on the feed tab (instead of single clicking on it), 
+and then click on the Me tab. Now the login button no longer works.
 Device: using iOS 13 - iPhone12
 ```
 
