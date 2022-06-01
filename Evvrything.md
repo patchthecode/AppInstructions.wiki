@@ -4,7 +4,7 @@ You an test the app in one of 3 ways.
 
 1. [iOS installation](https://rumble.com/v170jwt-ios-installation.html)
 2. Android installation
-3. No installation using your web-browser (advanced)
+3. No installation using your only your web-browser (advanced)
 
 ## Submitting bugs
 Bugs are submitted on this [discord channel](https://discord.com/channels/917262624092205106/981151093964804126) and should have a `Title` and a `description of how to recreate the bug`
