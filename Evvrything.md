@@ -1,5 +1,7 @@
 ## Installation guide
 
+You an test the app in one of 3 ways.
+
 1. iOS installation
 2. Android installation
 3. No installation using your web-browser (advanced)
