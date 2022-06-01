@@ -2,7 +2,7 @@
 
 You an test the app in one of 3 ways.
 
-1. iOS installation
+1. [iOS installation](https://rumble.com/v170jwt-ios-installation.html)
 2. Android installation
 3. No installation using your web-browser (advanced)
 
