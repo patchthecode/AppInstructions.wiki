@@ -3,7 +3,7 @@
 You an test the app in one of 3 ways.
 
 1. [iOS installation](https://rumble.com/v170jwt-ios-installation.html)
-2. Android installation
+2. [Android installation](https://github.com/patchthecode/AppInstructions/wiki/AndroidInstallation)
 3. No installation using your only your web-browser (advanced)
 
 ## Submitting bugs
