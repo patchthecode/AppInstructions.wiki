@@ -1,7 +1,7 @@
 Welcome to the AppInstructions wiki!
 ## Installation guide
 
-You an test the app in one of 3 ways.
+You an test the app in one of 3 ways. **But before installing, if you already have the old app downloaded, please delete it first.**
 
 1. [iOS installation](https://rumble.com/v170jwt-ios-installation.html)
 2. [Android installation](https://github.com/patchthecode/AppInstructions/wiki/AndroidInstallation)
